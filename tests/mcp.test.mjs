@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { after, before, describe, it } from 'node:test';
-import { createApp } from '../server.mjs';
+import { createApp } from '../lib/app.mjs';
 
 let server;
 let baseUrl;
