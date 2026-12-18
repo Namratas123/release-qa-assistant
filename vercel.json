@@ -1,5 +1,0 @@
-{
-  "rewrites": [
-    { "source": "/mcp/server-card", "destination": "/api/server-card" }
-  ]
-}

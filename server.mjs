@@ -56,9 +56,13 @@ export function createApp() {
   return app;
 }
 
+const app = createApp();
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const port = Number(process.env.PORT ?? 4700);
-  createApp().listen(port, () => {
+  app.listen(port, () => {
     console.log(`Release QA Assistant listening on http://localhost:${port}`);
   });
 }
+
+export default app;
